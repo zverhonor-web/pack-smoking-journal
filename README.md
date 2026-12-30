@@ -14,6 +14,10 @@
 2. В приложении коснитесь пачки, затем появившейся сигареты. Для подсчёта сигарет с виджета на экране «Домой» нажмите **+**. Используйте один способ на каждую отметку. В журнале видны время каждой отметки и итог за день. Ошибочную отметку можно отменить.
 3. Для контроля курения задайте дневной лимит. Добавьте цену пачки, чтобы видеть примерные расходы. Если хотите бросить курить, дневник поможет заметить, в какие часы вы курите чаще.
 
+### Как читать дневной лимит сигарет
+
+Если ваш лимит — 8, а сегодня в журнале 3 отметки, до лимита остаётся 5. Число на пачке показывает, сколько сигарет осталось в ней. Если пачку начали вчера, остаток учитывает и сигареты, которые отметили вчера.
+
 ## Pack — Smoking Journal
 
 This free cigarette counter works offline without an account. Your smoking journal stays on your device.
@@ -24,7 +28,11 @@ This free cigarette counter works offline without an account. Your smoking journ
 2. In the app, tap the pack and then the cigarette that appears. Or tap **+** on the Home Screen widget. Use one method per entry. Check the time of each entry and your daily total. You can undo an accidental tap.
 3. Set a daily limit and enter the price of a pack to track estimated spending. If you want to quit smoking, compare days to see when you smoke most often.
 
-## Windows x64 · 0.1.25
+### How to read your daily cigarette limit
+
+If your limit is 8 and you’ve logged 3 cigarettes today, you’re 5 below your limit. The number on the pack shows how many cigarettes are left. If you started the pack yesterday, that count also reflects the cigarettes you logged then.
+
+## Windows x64 · установка и проверка
 
 При обновлении сначала сохраните архив журнала в настройках и закройте «Пачку» через значок в области уведомлений. Устанавливайте поверх прежней версии в ту же папку.
 
@@ -35,9 +43,16 @@ If you’re updating, save a JSON archive in Settings and choose **Quit** from t
 Before extracting the ZIP, open PowerShell in the download folder and check its SHA-256. Extract and run the installer only if the hash matches. The EXE has no Authenticode signature. Keep Windows protection enabled.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Pachka-0.1.25-Windows-x64.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Pachka-0.1.26-Windows-x64.zip"
 ```
 
-**SHA-256** `5f38940ad829212790a1392e37a032651f2ba46027e1aeca135e3703a924d1fe`
+Сверьте сумму со строкой для скачанного имени файла. Для сохранённой копии 0.1.25 замените имя файла в команде на `Pachka-0.1.25-Windows-x64.zip`.
+
+Match the checksum to the row for the exact filename. For a saved copy of 0.1.25, replace the filename in the command with `Pachka-0.1.25-Windows-x64.zip`.
+
+| Архив Windows x64 | Байт | SHA-256 |
+| --- | ---: | --- |
+| `Pachka-0.1.26-Windows-x64.zip` | 121 536 436 | `6b3abeec1acf09691df5bdaa590d915683d67ad2dec3adffbadfde2d653f7d60` |
+| `Pachka-0.1.25-Windows-x64.zip` | 121 530 717 | `5f38940ad829212790a1392e37a032651f2ba46027e1aeca135e3703a924d1fe` |
 
 [Установка и обновление · Full setup and update guide](https://github.com/zverhonor-web/pack-smoking-journal/discussions/1)
