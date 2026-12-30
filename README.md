@@ -1,0 +1,41 @@
+# Пачка — журнал курения
+
+**Pack — Smoking Journal** · DZMITRY HRYNKEVICH · App Store ID 6845434326
+
+Бесплатный счётчик сигарет для взрослых, которые уже курят. Журнал работает без интернета и регистрации. Записи хранятся на устройстве.
+
+[Скачать в App Store](https://apps.apple.com/ru/app/%D0%BF%D0%B0%D1%87%D0%BA%D0%B0-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB-%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D0%B8%D1%8F/id6845434326?uo=4) · [Windows x64, ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Сайт на русском](https://pack-smoking-journal.zverhonor.chatgpt.site/ru/)
+
+## Как пользоваться «Пачкой»
+
+1. На iPhone или iPad установите приложение из App Store. Apple Watch работают в паре с iPhone.
+2. В приложении коснитесь пачки, затем появившейся сигареты. Для подсчёта сигарет с виджета на экране «Домой» нажмите **+**. Используйте один способ на каждую отметку. В журнале видны время каждой отметки и итог за день. Ошибочную отметку можно отменить.
+3. Для контроля курения задайте дневной лимит. Добавьте цену пачки, чтобы видеть примерные расходы. Если хотите бросить курить, дневник поможет заметить, в какие часы вы курите чаще.
+
+## Pack — Smoking Journal
+
+This free cigarette counter works offline without an account. Your smoking journal stays on your device.
+
+[Download on the App Store](https://apps.apple.com/us/app/pack-smoking-journal/id6845434326?uo=4) · [Windows x64 ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Website in English](https://pack-smoking-journal.zverhonor.chatgpt.site/en/)
+
+1. Install Pack on your iPhone or iPad. Use Apple Watch with your paired iPhone.
+2. In the app, tap the pack and then the cigarette that appears. Or tap **+** on the Home Screen widget. Use one method per entry. Check the time of each entry and your daily total. You can undo an accidental tap.
+3. Set a daily limit and enter the price of a pack to track estimated spending. If you want to quit smoking, compare days to see when you smoke most often.
+
+## Windows x64 · 0.1.25
+
+При обновлении сначала сохраните архив журнала в настройках и закройте «Пачку» через значок в области уведомлений. Устанавливайте поверх прежней версии в ту же папку.
+
+Перед распаковкой откройте PowerShell в папке загрузки и сверьте SHA-256 архива. Если сумма совпала, распакуйте ZIP и запустите установщик. У EXE нет подписи Authenticode. При несовпадении остановитесь. Не отключайте защиту Windows.
+
+If you’re updating, save a JSON archive in Settings and choose **Quit** from the Pack icon in the notification area. Install over the previous version in the same folder.
+
+Before extracting the ZIP, open PowerShell in the download folder and check its SHA-256. Extract and run the installer only if the hash matches. The EXE has no Authenticode signature. Keep Windows protection enabled.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Pachka-0.1.25-Windows-x64.zip"
+```
+
+**SHA-256** `5f38940ad829212790a1392e37a032651f2ba46027e1aeca135e3703a924d1fe`
+
+[Установка и обновление · Full setup and update guide](https://github.com/zverhonor-web/pack-smoking-journal/discussions/1)
