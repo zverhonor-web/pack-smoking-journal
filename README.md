@@ -12,7 +12,11 @@
 
 1. На iPhone или iPad установите приложение из App Store. Apple Watch работают в паре с iPhone.
 2. В приложении коснитесь пачки, затем появившейся сигареты. Для подсчёта сигарет с виджета на экране «Домой» нажмите **+**. Используйте один способ на каждую отметку. В журнале видны время каждой отметки и итог за день. Ошибочную отметку можно отменить.
-3. Для контроля курения задайте дневной лимит. Добавьте цену пачки, чтобы видеть примерные расходы. Если хотите бросить курить, дневник поможет заметить, в какие часы вы курите чаще.
+3. Для контроля курения задайте дневной лимит. Добавьте цену пачки, чтобы видеть примерные расходы.
+
+### Как вести дневник, если вы хотите бросить курить
+
+В «Журнале» раскройте строку «Сегодня», если записи скрыты. В [примере](https://pack-smoking-journal.zverhonor.chatgpt.site/assets/ru-38-log.jpg) три отметки за день — в 07:15, 09:42 и 11:43. На графике «По часам» видно, что все три пришлись на утро. Сравните записи за несколько дней, чтобы понять, повторяется ли это у вас.
 
 ### Как читать дневной лимит сигарет
 
@@ -26,7 +30,11 @@ This free cigarette counter works offline without an account. Your smoking journ
 
 1. Install Pack on your iPhone or iPad. Use Apple Watch with your paired iPhone.
 2. In the app, tap the pack and then the cigarette that appears. Or tap **+** on the Home Screen widget. Use one method per entry. Check the time of each entry and your daily total. You can undo an accidental tap.
-3. Set a daily limit and enter the price of a pack to track estimated spending. If you want to quit smoking, compare days to see when you smoke most often.
+3. Set a daily limit and enter the price of a pack to track estimated spending.
+
+### How to use a smoking journal when you want to quit
+
+Open **Log** and tap **Today** if the entries are hidden. In [this example](https://pack-smoking-journal.zverhonor.chatgpt.site/assets/en-38-log.jpg), the three entries are at 7:15, 9:42 and 11:43 a.m. The **By hour** chart shows that all three were in the morning. Compare a few days to see which times come up most often for you.
 
 ### How to read your daily cigarette limit
 
