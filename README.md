@@ -56,6 +56,12 @@ Paquete es gratis y permite contar tus cigarrillos sin internet ni cuenta. En «
 
 [Abrir en el App Store de Argentina](https://apps.apple.com/ar/app/paquete-diario-de-tabaco/id6845434326) · [Elegir la región del App Store](https://pack-smoking-journal.zverhonor.chatgpt.site/es/#app-store)
 
+## Røykedagbok før røykeslutt
+
+Planlegger du å slutte å røyke? Loggfør hver sigarett i Pack. I Log ser du klokkeslettet for hver sigarett, og i Chart kan du sammenligne hvor mange du har røykt fra dag til dag. Appen er gratis, fungerer uten nett og kan brukes på engelsk.
+
+[Åpne Pack i norsk App Store](https://apps.apple.com/no/app/id6845434326)
+
 ## Windows x64 · установка и проверка
 
 При обновлении сначала сохраните архив журнала в настройках и закройте «Пачку» через значок в области уведомлений. Устанавливайте поверх прежней версии в ту же папку.
