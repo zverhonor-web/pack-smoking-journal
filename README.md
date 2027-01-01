@@ -40,6 +40,12 @@ Open **Log** and tap **Today** if the entries are hidden. In [this example](http
 
 If your limit is 8 and you’ve logged 3 cigarettes today, you’re 5 below your limit. The number on the pack shows how many cigarettes are left. If you started the pack yesterday, that count also reflects the cigarettes you logged then.
 
+## Rauchtagebuch für iPhone und iPad
+
+Halte die Uhrzeit jeder Zigarette fest, sieh dir deine Tageswerte an und lege ein eigenes Tageslimit fest. Wenn du einen Rauchstopp vorbereitest, zeigt dir das Tagebuch, wann du besonders häufig rauchst. Die App ist kostenlos, funktioniert offline und braucht kein Konto.
+
+[Im deutschen App Store öffnen](https://apps.apple.com/de/app/pack-smoking-journal/id6845434326?uo=4) · [App-Store-Region auswählen](https://pack-smoking-journal.zverhonor.chatgpt.site/de/#app-store)
+
 ## Windows x64 · установка и проверка
 
 При обновлении сначала сохраните архив журнала в настройках и закройте «Пачку» через значок в области уведомлений. Устанавливайте поверх прежней версии в ту же папку.
