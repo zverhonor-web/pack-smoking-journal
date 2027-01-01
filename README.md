@@ -40,6 +40,10 @@ Open **Log** and tap **Today** if the entries are hidden. In [this example](http
 
 If your limit is 8 and you’ve logged 3 cigarettes today, you’re 5 below your limit. The number on the pack shows how many cigarettes are left. If you started the pack yesterday, that count also reflects the cigarettes you logged then.
 
+**हिंदी · iPhone**
+
+[भारत के App Store में Pack खोलें](https://apps.apple.com/in/app/pack-smoking-journal/id6845434326)। **लॉग → आज** (**Log → Today**) में हर दर्ज सिगरेट का समय और आज की कुल गिनती देखें। रोज़ की सीमा **सेटिंग → दैनिक सीमा** (**Settings → Daily limit**) में तय करें।
+
 ## Rauchtagebuch für iPhone und iPad
 
 Halte die Uhrzeit jeder Zigarette fest, sieh dir deine Tageswerte an und lege ein eigenes Tageslimit fest. Wenn du einen Rauchstopp vorbereitest, zeigt dir das Tagebuch, wann du besonders häufig rauchst. Die App ist kostenlos, funktioniert offline und braucht kein Konto.
