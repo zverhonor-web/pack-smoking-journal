@@ -4,7 +4,7 @@
 
 Бесплатный счётчик сигарет для взрослых, которые уже курят. Журнал работает без интернета и регистрации. Записи хранятся на устройстве.
 
-[Скачать в App Store](https://apps.apple.com/ru/app/%D0%BF%D0%B0%D1%87%D0%BA%D0%B0-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB-%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D0%B8%D1%8F/id6845434326?uo=4) · [Windows x64, ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Сайт на русском](https://pack-smoking-journal.zverhonor.chatgpt.site/ru/)
+[Скачать в App Store](https://apps.apple.com/ru/app/%D0%BF%D0%B0%D1%87%D0%BA%D0%B0-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB-%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D0%B8%D1%8F/id6845434326?uo=4) · [Windows x64, ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Запасной сайт на русском](https://zverhonor-web.github.io/pack-smoking-journal/ru/)
 
 Сайт / Website · [Русский](https://pack-smoking-journal.zverhonor.chatgpt.site/ru/) · [English](https://pack-smoking-journal.zverhonor.chatgpt.site/en/) · [Español](https://pack-smoking-journal.zverhonor.chatgpt.site/es/) · [Deutsch](https://pack-smoking-journal.zverhonor.chatgpt.site/de/) · [Français](https://pack-smoking-journal.zverhonor.chatgpt.site/fr/) · [Italiano](https://pack-smoking-journal.zverhonor.chatgpt.site/it/) · [Nederlands](https://pack-smoking-journal.zverhonor.chatgpt.site/nl/) · [Polski](https://pack-smoking-journal.zverhonor.chatgpt.site/pl/) · [Português](https://pack-smoking-journal.zverhonor.chatgpt.site/pt/)
 
