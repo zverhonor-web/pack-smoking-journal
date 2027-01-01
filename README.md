@@ -46,6 +46,12 @@ Halte die Uhrzeit jeder Zigarette fest, sieh dir deine Tageswerte an und lege ei
 
 [Im deutschen App Store öffnen](https://apps.apple.com/de/app/pack-smoking-journal/id6845434326?uo=4) · [App-Store-Region auswählen](https://pack-smoking-journal.zverhonor.chatgpt.site/de/#app-store)
 
+## Contador de cigarrillos y diario para iPhone y iPad
+
+Paquete es gratis y permite contar tus cigarrillos sin internet ni cuenta. En «Registro» puedes consultar la hora de cada cigarrillo y el total del día. Si quieres controlar el consumo, puedes fijar tu propio límite diario.
+
+[Abrir en el App Store de Argentina](https://apps.apple.com/ar/app/paquete-diario-de-tabaco/id6845434326) · [Elegir la región del App Store](https://pack-smoking-journal.zverhonor.chatgpt.site/es/#app-store)
+
 ## Windows x64 · установка и проверка
 
 При обновлении сначала сохраните архив журнала в настройках и закройте «Пачку» через значок в области уведомлений. Устанавливайте поверх прежней версии в ту же папку.
