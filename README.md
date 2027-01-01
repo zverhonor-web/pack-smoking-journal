@@ -26,7 +26,7 @@
 
 This free cigarette counter works offline without an account. Your smoking journal stays on your device.
 
-[Download on the App Store](https://apps.apple.com/us/app/pack-smoking-journal/id6845434326?uo=4) · [Windows x64 ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Website in English](https://pack-smoking-journal.zverhonor.chatgpt.site/en/)
+[Download on the App Store (US)](https://apps.apple.com/us/app/pack-smoking-journal/id6845434326?uo=4) · [Windows x64 ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Choose your App Store country or region](https://pack-smoking-journal.zverhonor.chatgpt.site/en/#app-store)
 
 1. Install Pack on your iPhone or iPad. Use Apple Watch with your paired iPhone.
 2. In the app, tap the pack and then the cigarette that appears. Or tap **+** on the Home Screen widget. Use one method per entry. Check the time of each entry and your daily total. You can undo an accidental tap.
