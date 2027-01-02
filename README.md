@@ -4,9 +4,17 @@
 
 Бесплатный счётчик сигарет для взрослых, которые уже курят. Журнал работает без интернета и регистрации. Записи хранятся на устройстве.
 
-[Скачать в App Store](https://apps.apple.com/ru/app/%D0%BF%D0%B0%D1%87%D0%BA%D0%B0-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB-%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D0%B8%D1%8F/id6845434326?uo=4) · [Windows x64, ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Запасной сайт на русском](https://zverhonor-web.github.io/pack-smoking-journal/ru/)
+[Скачать в App Store](https://apps.apple.com/ru/app/%D0%BF%D0%B0%D1%87%D0%BA%D0%B0-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB-%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D0%B8%D1%8F/id6845434326?uo=4) · [Windows x64, ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Счётчик сигарет на iPhone](https://zverhonor-web.github.io/pack-smoking-journal/ru/)
 
 Сайт / Website · [Русский](https://pack-smoking-journal.zverhonor.chatgpt.site/ru/) · [English](https://pack-smoking-journal.zverhonor.chatgpt.site/en/) · [Español](https://pack-smoking-journal.zverhonor.chatgpt.site/es/) · [Deutsch](https://pack-smoking-journal.zverhonor.chatgpt.site/de/) · [Français](https://pack-smoking-journal.zverhonor.chatgpt.site/fr/) · [Italiano](https://pack-smoking-journal.zverhonor.chatgpt.site/it/) · [Nederlands](https://pack-smoking-journal.zverhonor.chatgpt.site/nl/) · [Polski](https://pack-smoking-journal.zverhonor.chatgpt.site/pl/) · [Português](https://pack-smoking-journal.zverhonor.chatgpt.site/pt/)
+
+## Контроль курения на iPhone
+
+В «Пачке» 0.1.30 можно вести журнал и сверять итог с дневным лимитом. Попробуйте на примере без установки приложения.
+
+- [Проверить дневной лимит за неделю](https://zverhonor-web.github.io/pack-smoking-journal/ru/kontrol-kureniya/). Среднее за неделю может скрыть дни, когда вы вышли за лимит.
+- [Добавить виджет на экран «Домой»](https://pack-smoking-journal.zverhonor.chatgpt.site/ru/vidzhet-schetchika-sigaret/). Попробуйте нажать «+» и посмотрите, чем отличается остаток в пачке от итога за день.
+- [Посчитать расходы на сигареты](https://pack-smoking-journal.zverhonor.chatgpt.site/ru/kalkulyator-rashodov-na-sigarety/). Укажите цену пачки и количество сигарет в день.
 
 ## Как пользоваться «Пачкой»
 
@@ -16,7 +24,7 @@
 
 ### Как вести дневник, если вы хотите бросить курить
 
-В «Журнале» раскройте строку «Сегодня», если записи скрыты. В [примере](https://pack-smoking-journal.zverhonor.chatgpt.site/assets/ru-38-log.jpg) три отметки за день — в 07:15, 09:42 и 11:43. На графике «По часам» видно, что все три пришлись на утро. Сравните записи за несколько дней, чтобы понять, повторяется ли это у вас.
+[Сравните время отметок за несколько дней](https://zverhonor-web.github.io/pack-smoking-journal/ru/dnevnik-pered-otkazom-ot-kureniya/). В «Журнале» раскройте строку «Сегодня», если записи скрыты. В [примере](https://pack-smoking-journal.zverhonor.chatgpt.site/assets/ru-42-log.jpg) три отметки за день — в 07:15, 09:42 и 11:43. На графике «По часам» видно, что все три пришлись на утро. Сравните записи за несколько дней, чтобы понять, повторяется ли это у вас.
 
 ### Как читать дневной лимит сигарет
 
@@ -24,7 +32,11 @@
 
 ## Pack — Smoking Journal
 
-This free cigarette counter works offline without an account. Your smoking journal stays on your device.
+Pack 0.1.30 is a free [cigarette counter for iPhone and iPad](https://zverhonor-web.github.io/pack-smoking-journal/en/). It works offline without an account. Your smoking journal stays on your device.
+
+- [Check a daily cigarette limit over seven days](https://zverhonor-web.github.io/pack-smoking-journal/en/daily-cigarette-limit/). See which days went over the limit, even when the average looks low.
+- [Try the iPhone cigarette counter widget](https://pack-smoking-journal.zverhonor.chatgpt.site/en/cigarette-counter-widget/). See how one tap changes both the daily count and the number left in the pack.
+- [Estimate cigarette costs](https://pack-smoking-journal.zverhonor.chatgpt.site/en/cigarette-cost-calculator/) using your own pack price and daily count.
 
 [Download on the App Store (US)](https://apps.apple.com/us/app/pack-smoking-journal/id6845434326?uo=4) · [Windows x64 ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Choose your App Store country or region](https://pack-smoking-journal.zverhonor.chatgpt.site/en/#app-store)
 
@@ -34,7 +46,7 @@ This free cigarette counter works offline without an account. Your smoking journ
 
 ### How to use a smoking journal when you want to quit
 
-Open **Log** and tap **Today** if the entries are hidden. In [this example](https://pack-smoking-journal.zverhonor.chatgpt.site/assets/en-38-log.jpg), the three entries are at 7:15, 9:42 and 11:43 a.m. The **By hour** chart shows that all three were in the morning. Compare a few days to see which times come up most often for you.
+[Compare smoking times across several days](https://zverhonor-web.github.io/pack-smoking-journal/en/cigarette-tracker-before-you-quit-smoking/). Open **Log** and tap **Today** if the entries are hidden. In [this example](https://pack-smoking-journal.zverhonor.chatgpt.site/assets/en-42-log.jpg), the three entries are at 7:15, 9:42 and 11:43 a.m. The **By hour** chart shows that all three were in the morning. Compare a few days to see which times come up most often for you.
 
 ### How to read your daily cigarette limit
 
