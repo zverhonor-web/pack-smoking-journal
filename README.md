@@ -8,6 +8,12 @@
 
 Сайт / Website · [Русский](https://pack-smoking-journal.zverhonor.chatgpt.site/ru/) · [English](https://pack-smoking-journal.zverhonor.chatgpt.site/en/) · [Español](https://pack-smoking-journal.zverhonor.chatgpt.site/es/) · [Deutsch](https://pack-smoking-journal.zverhonor.chatgpt.site/de/) · [Français](https://pack-smoking-journal.zverhonor.chatgpt.site/fr/) · [Italiano](https://pack-smoking-journal.zverhonor.chatgpt.site/it/) · [Nederlands](https://pack-smoking-journal.zverhonor.chatgpt.site/nl/) · [Polski](https://pack-smoking-journal.zverhonor.chatgpt.site/pl/) · [Português](https://pack-smoking-journal.zverhonor.chatgpt.site/pt/)
 
+**Сколько сигарет за день и сколько осталось в пачке?** Посмотрите на примере и попробуйте отменить отметку.
+
+**Try the cigarette counter in your language.** Log a sample entry, undo it and see how your daily total differs from the number left in the pack.
+
+[日本語](https://pack-smoking-journal.zverhonor.chatgpt.site/ja/) · [한국어](https://pack-smoking-journal.zverhonor.chatgpt.site/ko/) · [简体中文](https://pack-smoking-journal.zverhonor.chatgpt.site/zh/) · [हिन्दी](https://pack-smoking-journal.zverhonor.chatgpt.site/hi/) · [Bahasa Indonesia](https://pack-smoking-journal.zverhonor.chatgpt.site/id/) · [Tiếng Việt](https://pack-smoking-journal.zverhonor.chatgpt.site/vi/) · [العربية](https://pack-smoking-journal.zverhonor.chatgpt.site/ar/) · [Українська](https://pack-smoking-journal.zverhonor.chatgpt.site/uk/) · [Română](https://pack-smoking-journal.zverhonor.chatgpt.site/ro/) · [Svenska](https://pack-smoking-journal.zverhonor.chatgpt.site/sv/) · [Türkçe](https://pack-smoking-journal.zverhonor.chatgpt.site/tr/)
+
 ## Контроль курения на iPhone
 
 В «Пачке» 0.1.30 можно вести журнал и сверять итог с дневным лимитом. Попробуйте на примере без установки приложения.
@@ -39,6 +45,8 @@ Pack 0.1.30 is a free [cigarette counter for iPhone and iPad](https://zverhonor-
 - [Estimate cigarette costs](https://pack-smoking-journal.zverhonor.chatgpt.site/en/cigarette-cost-calculator/) using your own pack price and daily count.
 
 [Download on the App Store (US)](https://apps.apple.com/us/app/pack-smoking-journal/id6845434326?uo=4) · [Windows x64 ZIP](https://drive.google.com/file/d/1qSXUILCU5sz8Rg-BrSSmZ-qy9qhxXnAB/view) · [Choose your App Store country or region](https://pack-smoking-journal.zverhonor.chatgpt.site/en/#app-store)
+
+**Looking for Pack outside the US?** Open your local App Store listing for [the UK](https://apps.apple.com/gb/app/id6845434326), [Canada](https://apps.apple.com/ca/app/id6845434326), [Australia](https://apps.apple.com/au/app/id6845434326) or [New Zealand](https://apps.apple.com/nz/app/id6845434326). The same app uses ID 6845434326 in every supported region.
 
 1. Install Pack on your iPhone or iPad. Use Apple Watch with your paired iPhone.
 2. In the app, tap the pack and then the cigarette that appears. Or tap **+** on the Home Screen widget. Use one method per entry. Check the time of each entry and your daily total. You can undo an accidental tap.
